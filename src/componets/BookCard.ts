@@ -36,9 +36,24 @@ export class BookCard extends LitElement {
   @property({ type: Number }) year = 0;
   @property({ type: Boolean, reflect: true }) bestseller = false;
 
+  private onClick() {
+    this.dispatchEvent(
+      new CustomEvent("book-selected", {
+        detail: {
+          title: this.title,
+          author: this.author,
+          year: this.year,
+          bestseller: this.bestseller,
+        },
+        bubbles: true,
+        composed: true,
+      }),
+    );
+  }
+
   render() {
     return html`
-      <div class="card">
+      <div class="card" @click=${this.onClick}>
         ${this.bestseller ? html`<div class="badge">Bestseller</div>` : ""}
         <h3>${this.title}</h3>
         <p>by ${this.author}</p>
