@@ -12,7 +12,7 @@ export class BookCard extends LitElement {
       position: relative;
     }
     h3 {
-      margin: 0 0 0.5rem 0;
+      margin: 1rem 0 0.5rem 0;
     }
     p {
       margin: 0.25rem 0;
@@ -27,7 +27,7 @@ export class BookCard extends LitElement {
       font-weight: bold;
       padding: 0.2rem 0.5rem;
       border-radius: 4px;
-      font-weight: 0.8rem;
+      font-size: 0.8rem;
     }
   `;
 

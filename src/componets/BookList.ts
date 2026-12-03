@@ -39,7 +39,6 @@ export class BookList extends LitElement {
               <p><strong>Title:</strong>${this.selectedBook.title}</p>
               <p><strong>Author:</strong>${this.selectedBook.author}</p>
               <p><strong>Year:</strong>${this.selectedBook.year}</p>
-              <p><strong>Year:</strong>${this.selectedBook.year}</p>
               <p><strong> ${this.selectedBook.bestseller ? "This is a bestseller" : ""} </strong></p>
             </div>`
           : html`<p>Click a book to see details</p>`}
